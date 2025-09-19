@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou a zAlicex
+# 👋 Olá! Eu sou a Alice Oliveira
 
 ## 🚀 Sobre mim
 - 💻 Desenvolvedora focada em aplicações web
