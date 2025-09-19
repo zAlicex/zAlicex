@@ -1,16 +1,12 @@
-## Hi there 👋
+# 👋 Olá! Eu sou a zAlicex
 
-<!--
-**zAlicex/zAlicex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 💻 Desenvolvedora focada em aplicações web
+- 🌱 Aprendendo e evoluindo com **Django** e o ecossistema **Python**
+- 🎯 Objetivo: criar soluções robustas, seguras e bem estruturadas
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas
+- **Backend:** Python • Django
+- **Frontend:** HTML • CSS • JavaScript • Bootstrap
+- **Controle de versão:** Git & GitHub
+- **Outros:** consumo de APIs REST, integração frontend/backend
